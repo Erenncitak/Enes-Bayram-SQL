@@ -1,0 +1,11 @@
+D:\Enes Bayram SQL\adoNetPratik\bin\Debug\adoNetPratik.exe.config
+D:\Enes Bayram SQL\adoNetPratik\bin\Debug\adoNetPratik.exe
+D:\Enes Bayram SQL\adoNetPratik\bin\Debug\adoNetPratik.pdb
+D:\Enes Bayram SQL\adoNetPratik\obj\Debug\adoNetPratik.csproj.AssemblyReference.cache
+D:\Enes Bayram SQL\adoNetPratik\obj\Debug\adoNetPratik.Form1.resources
+D:\Enes Bayram SQL\adoNetPratik\obj\Debug\adoNetPratik.Properties.Resources.resources
+D:\Enes Bayram SQL\adoNetPratik\obj\Debug\adoNetPratik.csproj.GenerateResource.cache
+D:\Enes Bayram SQL\adoNetPratik\obj\Debug\adoNetPratik.csproj.CoreCompileInputs.cache
+D:\Enes Bayram SQL\adoNetPratik\obj\Debug\adoNetPratik.exe
+D:\Enes Bayram SQL\adoNetPratik\obj\Debug\adoNetPratik.pdb
+D:\Enes Bayram SQL\adoNetPratik\obj\Debug\adoNetPratik.exe.config

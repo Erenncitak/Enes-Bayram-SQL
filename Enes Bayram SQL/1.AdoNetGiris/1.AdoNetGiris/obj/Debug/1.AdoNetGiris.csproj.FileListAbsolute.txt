@@ -1,0 +1,8 @@
+D:\Enes Bayram SQL\1.AdoNetGiris\1.AdoNetGiris\bin\Debug\1.AdoNetGiris.exe.config
+D:\Enes Bayram SQL\1.AdoNetGiris\1.AdoNetGiris\bin\Debug\1.AdoNetGiris.exe
+D:\Enes Bayram SQL\1.AdoNetGiris\1.AdoNetGiris\bin\Debug\1.AdoNetGiris.pdb
+D:\Enes Bayram SQL\1.AdoNetGiris\1.AdoNetGiris\obj\Debug\1.AdoNetGiris.csproj.AssemblyReference.cache
+D:\Enes Bayram SQL\1.AdoNetGiris\1.AdoNetGiris\obj\Debug\1.AdoNetGiris.csproj.CoreCompileInputs.cache
+D:\Enes Bayram SQL\1.AdoNetGiris\1.AdoNetGiris\obj\Debug\1.AdoNetGiris.exe
+D:\Enes Bayram SQL\1.AdoNetGiris\1.AdoNetGiris\obj\Debug\1.AdoNetGiris.pdb
+D:\Enes Bayram SQL\1.AdoNetGiris\1.AdoNetGiris\obj\Debug\1.AdoNetGiris.exe.config
